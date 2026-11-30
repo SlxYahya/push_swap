@@ -1,0 +1,53 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: yasaber <yasaber@student.1337.ma>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/28 13:16:22 by yasaber           #+#    #+#             */
+/*   Updated: 2026/11/29 01:11:19 by yasaber          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#ifndef PUSH_SWAP_H
+# define PUSH_SWAP_H
+
+# include <unistd.h>
+# include <stdlib.h>
+# include <limits.h>
+
+typedef struct s_list
+{
+	int				value;
+	int				index;
+	struct s_list	*prev;
+	struct s_list	*next;
+}					t_list;
+
+int				ft_valid_atoi(char *str, int *num);
+int				main(int argc, char **argv);
+int				ft_strncmp(const char *s1, const char *s2, size_t n);
+char			**ft_split(char const *s, char c);
+void			ft_lstadd_back(t_list **lst, t_list *new);
+void			ft_lstfree(t_list **lst);
+void    		ft_swap(t_list   **lst);
+void    		ft_push(t_list **src, t_list **dst);
+void			ft_rotate(t_list **lst);
+void    		ft_reverse_rotate(t_list **lst);
+void			ft_sa(t_list **a);
+void			ft_sb(t_list **b);
+void			ft_ss(t_list **a, t_list **b);
+void			ft_pa(t_list **a, t_list **b);
+void			ft_pb(t_list **a, t_list **b);
+void			ft_ra(t_list **a);
+void			ft_rb(t_list **b);
+void			ft_rr(t_list **a, t_list **b);
+void			ft_rra(t_list **a);
+void			ft_rrb(t_list **b);
+void			ft_rrr(t_list **a, t_list **b);
+float			ft_disorder(t_list *a);
+t_list			*ft_lstnew(int value);
+t_list			*ft_lst_last(t_list *lst);
+
+#endif
